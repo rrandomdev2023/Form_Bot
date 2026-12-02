@@ -1,0 +1,12 @@
+{
+  "name": "Ani",
+  "email": "ani@example.com",
+  "roll": "MCA12345",
+  "phone": "9999999999",
+  "gender": "Male",
+  "skills": ["Python", "Flutter"],
+  "files": {
+    "resume": "/full/path/to/resume.pdf",
+    "cv": "/full/path/to/cv.pdf"
+  }
+}
